@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1>Quiz App</h1>
+            <div class="score-board">
+                <span>Question: <span id="questionNum">1</span>/<span id="totalQuestions">5</span></span>
+                <span>Score: <span id="score">0</span></span>
+            </div>
+        </div>
+        
+        <div class="question-box">
+            <h2 id="question">What is the capital of France?</h2>
+        </div>
+        
+        <div class="options" id="options">
+            <button class="option" data-answer="0">Paris</button>
+            <button class="option" data-answer="1">London</button>
+            <button class="option" data-answer="2">Berlin</button>
+            <button class="option" data-answer="3">Madrid</button>
+        </div>
+        
+        <div class="quiz-footer">
+            <button id="nextBtn" disabled>Next Question</button>
+        </div>
+    </div>
+    
+    <div class="result-box" id="resultBox">
+        <h2>Quiz Completed!</h2>
+        <p>Your Score: <span id="finalScore">0</span>/<span id="finalTotal">5</span></p>
+        <p id="resultMessage"></p>
+        <button id="restartBtn">Play Again</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

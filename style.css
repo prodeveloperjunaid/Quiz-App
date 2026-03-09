@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 600px;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.quiz-header h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+.score-board {
+    display: flex;
+    gap: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+.score-board span span {
+    color: #667eea;
+    font-weight: bold;
+}
+
+.question-box {
+    margin-bottom: 30px;
+}
+
+#question {
+    color: #333;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.option {
+    padding: 15px 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: #333;
+}
+
+.option:hover:not([disabled]) {
+    border-color: #667eea;
+    background: #f8f9ff;
+}
+
+.option.correct {
+    border-color: #28a745;
+    background: #d4edda;
+    color: #155724;
+}
+
+.option.wrong {
+    border-color: #dc3545;
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.option[disabled] {
+    cursor: default;
+}
+
+.quiz-footer {
+    text-align: center;
+}
+
+#nextBtn, #restartBtn {
+    padding: 15px 40px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#nextBtn:hover:not([disabled]), #restartBtn:hover {
+    background: #5568d3;
+}
+
+#nextBtn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.result-box {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    z-index: 100;
+}
+
+.result-box.show {
+    display: block;
+}
+
+.result-box h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.result-box p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.result-box p span {
+    color: #667eea;
+    font-weight: bold;
+}
+
+#resultMessage {
+    margin-bottom: 30px;
+}
+
+@media (max-width: 500px) {
+    .options {
+        grid-template-columns: 1fr;
+    }
+}
